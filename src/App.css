@@ -1,0 +1,45 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.4s, color 0.4s;
+}
+:root {
+  --bg: #f9f9f9;
+  --text: #222;
+}
+.dark-theme {
+  --bg: #1e1e1e;
+  --text: #fff;
+}
+
+.light-theme {
+  --bg: #f9f9f9;
+  --text: #222;
+}
+.navbar {
+  background-color: #222;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+  position: fixed;   
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; 
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.content {
+  padding: 80px 20px;
+}
